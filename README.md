@@ -53,4 +53,4 @@ Custom Weather Icons – For representing conditions like clear, cloud, rain, sn
 
 1.Node.js & npm – For managing dependencies and running the development server.
 
-1.VS Code (or any code editor) – For writing React components and CSS.
+2.VS Code (or any code editor) – For writing React components and CSS.
